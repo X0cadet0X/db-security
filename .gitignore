@@ -1,0 +1,6 @@
+demo.db
+output/
+__pycache__/
+*.pyc
+.venv/
+.git/
