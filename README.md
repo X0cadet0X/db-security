@@ -1,4 +1,4 @@
-# db-security-demo17
+# db-security
 Мини проект по БД параметризованные запросы vs SQL-инъекция на Python + SQLite
 
 # Демо: параметризованные запросы vs SQL-инъекция на Python + SQLite
