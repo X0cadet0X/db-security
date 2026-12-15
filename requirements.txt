@@ -1,3 +1,0 @@
-# Зависимостей нет.
-# Используется стандартная библиотека Python:
-# sqlite3, hashlib, argparse, json, pathlib, datetime, re, math.
